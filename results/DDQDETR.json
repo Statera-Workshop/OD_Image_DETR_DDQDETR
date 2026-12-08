@@ -1,0 +1,11 @@
+{
+ "model": "DDQDETR",
+ "mAP50": 0.9598,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "configs/ddq/ddq-detr-4scale_r50_8xb2-12e_coco.py",
+ "init": "mmdet/ddq_r50_4scale_12e.pth",
+ "epochs": 30,
+ "seed": 0,
+ "commit": "44ebd17b145c2372c4b700bfb9cb20dbd28ab64a"
+}
